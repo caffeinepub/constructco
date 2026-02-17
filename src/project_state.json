@@ -1,11 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 3,
+  "projectStateVersion": 5,
   "summary": "Build a simple construction company website with standard pages (Home, About, Services, Projects, Contact).",
   "architectural_notes": [],
   "known_issues": [],
   "isFixRequest": false,
-  "imageRequirements": "## Required Images\n- Construction company logo mark + wordmark, modern industrial style, safety yellow/black on transparent background (construction-logo.dim_512x256.png)\n- Hero background image showing a modern construction site/crane silhouette with dark overlay and space for headline text (construction-hero-bg.dim_1920x900.jpg)",
   "existing_features": [
     {
       "id": "feature-create-a-responsive-construction-company-website-with-these-routes-pages-home-about-services-projects-and-contact",
@@ -85,6 +84,20 @@
       "id": "AR-1",
       "summary": "Create a simple construction company website with pages: Home, About, Services, Projects, Contact.",
       "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Provide the website implementation as code (source code output/export).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add a top-level README that provides the full website implementation as code by documenting how to install dependencies, run the frontend locally, and build/deploy the project with dfx (including any required commands) so the user can copy the repository and run it end-to-end.",
+      "reqIds": [
+        "REQ-10"
+      ],
       "status": "pending"
     }
   ],

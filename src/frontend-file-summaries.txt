@@ -15,5 +15,6 @@
   "frontend/src/components/contact/ContactForm.tsx": "Contact form component with client-side validation for name, email, and message fields, including error handling and success feedback.",
   "frontend/src/hooks/useQueries.ts": "Empty placeholder file for React Query hooks to be added when backend functionality is implemented.",
   "frontend/src/index.css": "Global styles with industrial construction theme using OKLCH color system, featuring charcoal/near-black backgrounds and safety yellow accents for both light and dark modes.",
-  "frontend/tailwind.config.js": "Tailwind configuration extended with construction theme colors, custom semantic color tokens, Inter font family, and minimal border radius for industrial aesthetic."
+  "frontend/tailwind.config.js": "Tailwind configuration extended with construction theme colors, custom semantic color tokens, Inter font family, and minimal border radius for industrial aesthetic.",
+  "README.md": "Comprehensive documentation for the ConstructCo application including prerequisites, installation steps, development commands, project structure, deployment instructions, and verification checklist for all five pages (Home, About, Services, Projects, Contact)."
 }
