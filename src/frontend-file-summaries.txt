@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up TanStack Router with routes for Home, About, Services, Projects, and Contact pages, all wrapped in the SiteLayout component.",
+  "frontend/src/components/layout/SiteLayout.tsx": "Layout wrapper component that provides consistent header and footer structure across all pages with main content area.",
+  "frontend/src/components/layout/SiteHeader.tsx": "Responsive header component with logo, navigation menu, active route highlighting, mobile menu toggle, and CTA button.",
+  "frontend/src/components/layout/SiteFooter.tsx": "Footer component with company info, quick links, services list, contact details, social media icons, and attribution to caffeine.ai with UTM tracking.",
+  "frontend/src/pages/HomePage.tsx": "Home page featuring hero section with background image, stats section, about preview, services highlights, and call-to-action section.",
+  "frontend/src/pages/AboutPage.tsx": "About page with company story, mission/vision cards, values section, and \"Why Choose Us\" grid showcasing company strengths.",
+  "frontend/src/pages/ServicesPage.tsx": "Services page displaying grid of service cards (residential, commercial, renovation, consulting, project management, concrete) and process timeline.",
+  "frontend/src/pages/ProjectsPage.tsx": "Projects portfolio page with grid of project cards showing completed work across different categories and project statistics section.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with validated contact form and contact information cards displaying phone, email, address, and business hours.",
+  "frontend/src/components/sections/ServicesHighlights.tsx": "Reusable services highlights section with four service cards and link to full services page, used on the home page.",
+  "frontend/src/components/sections/ValuesSection.tsx": "Reusable values section displaying four core company values (Integrity, Collaboration, Quality, Innovation) with icons and descriptions.",
+  "frontend/src/components/services/ServiceCard.tsx": "Reusable service card component displaying icon, title, and description with hover effects and consistent styling.",
+  "frontend/src/components/projects/ProjectCard.tsx": "Reusable project card component with category badge, title, and description for portfolio display.",
+  "frontend/src/components/contact/ContactForm.tsx": "Contact form component with client-side validation for name, email, and message fields, including error handling and success feedback.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for React Query hooks to be added when backend functionality is implemented.",
+  "frontend/src/index.css": "Global styles with industrial construction theme using OKLCH color system, featuring charcoal/near-black backgrounds and safety yellow accents for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with construction theme colors, custom semantic color tokens, Inter font family, and minimal border radius for industrial aesthetic."
+}

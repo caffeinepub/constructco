@@ -1,0 +1,183 @@
+{
+  "kind": "build_request",
+  "title": "Construction Company Website (Home, About, Services, Projects, Contact)",
+  "projectName": "ConstructCo",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive construction company website with these routes/pages: Home, About, Services, Projects, and Contact.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a simple construction company website with pages: Home, About, Services, Projects, Contact."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation allows visiting Home, About, Services, Projects, and Contact pages without full page reloads.",
+        "All pages are mobile-first and display correctly on small and large screens."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a consistent site-wide layout with a header (logo + primary navigation) and footer (basic company info + quick links) across all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a simple construction company website with pages: Home, About, Services, Projects, Contact."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header and footer appear consistently on all pages.",
+        "Active navigation state is visually indicated for the current page."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build the Home page with a hero section, a short company intro section, a services highlights section, and a call-to-action leading to the Contact page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a simple construction company website with pages: Home, About, Services, Projects, Contact."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home page includes at least: hero, intro, services highlights, and a clear CTA to Contact.",
+        "Hero and sections scale properly across common breakpoints."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build the About page with company overview content and a simple values/mission section suitable for a construction business.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a simple construction company website with pages: Home, About, Services, Projects, Contact."
+        ]
+      },
+      "acceptanceCriteria": [
+        "About page contains a company overview and a values/mission section.",
+        "Content is readable and well-spaced on mobile and desktop."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Build the Services page with a grid/list of services (e.g., Residential, Commercial, Renovation, Consulting) using reusable service card components.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a simple construction company website with pages: Home, About, Services, Projects, Contact."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services are presented in a responsive grid/list.",
+        "Service cards are visually consistent and reusable."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Build the Projects page with a responsive portfolio/gallery layout showing several example projects (title + short description).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a simple construction company website with pages: Home, About, Services, Projects, Contact."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Projects page renders a responsive gallery/grid of example projects.",
+        "Each project shows at least a title and short description."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Build the Contact page with a contact form (name, email, message) and a static contact information block (phone/email/address placeholders). The form may be non-submitting initially, but it must validate required fields on the client.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a simple construction company website with pages: Home, About, Services, Projects, Contact."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form has fields: name, email, message.",
+        "Client-side validation prevents submit with empty required fields and shows clear error messages.",
+        "Contact info block is visible on the Contact page."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Apply a cohesive visual theme inspired by the uploaded construction template screenshots, using an industrial/safety palette (e.g., charcoal/near-black, safety yellow, off-white) with bold typography and clean section spacing, and enforce it consistently across all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "The user has uploaded 2 image(s): image.png, download.webp."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Typography, colors, buttons, and section spacing are consistent across all pages.",
+        "The theme avoids default/unstyled look and clearly resembles a modern construction-industry site aesthetic."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Generate and include required static image assets (logo and a hero background) and use them in the UI by placing them under frontend/public/assets/generated and referencing them directly from the frontend (not via the backend).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "The user has uploaded 2 image(s): image.png, download.webp."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images exist under frontend/public/assets/generated.",
+        "Header uses the generated logo asset.",
+        "Home hero uses the generated hero background asset.",
+        "No backend endpoints are used to serve or transform images."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text.",
+    "Do not edit files under frontend/src/components/ui (compose them instead).",
+    "Do not edit immutable Internet Identity/actor hook files listed in SYSTEM_CONTEXT.",
+    "Backend must remain a single Motoko actor (no additional backend services)."
+  ],
+  "nonGoals": [
+    "Internet Identity authentication and user accounts.",
+    "Admin dashboard or CMS for editing pages.",
+    "Blog, e-commerce, payments, or quote/booking workflows.",
+    "Real-time chat or WebSocket-based features."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Construction company logo mark + wordmark, modern industrial style, safety yellow/black on transparent background (construction-logo.dim_512x256.png)",
+      "Hero background image showing a modern construction site/crane silhouette with dark overlay and space for headline text (construction-hero-bg.dim_1920x900.jpg)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a simple construction company website with standard pages (Home, About, Services, Projects, Contact).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Construction company logo mark + wordmark, modern industrial style, safety yellow/black on transparent background (construction-logo.dim_512x256.png)\n- Hero background image showing a modern construction site/crane silhouette with dark overlay and space for headline text (construction-hero-bg.dim_1920x900.jpg)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-construction-company-website-with-these-routes-pages-home-about-services-projects-and-contact",
+      "title": "Create a responsive construction company website with these routes/pages: Home, About, Services, Projects, and Contact.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-consistent-site-wide-layout-with-a-header-logo-primary-navigation-and-footer-basic-company-info-quick-links-across-all-pages",
+      "title": "Implement a consistent site-wide layout with a header (logo + primary navigation) and footer (basic company info + quick links) across all pages.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-with-a-hero-section-a-short-company-intro-section-a-services-highlights-section-and-a-call-to-action-leading-to-the-contact-page",
+      "title": "Build the Home page with a hero section, a short company intro section, a services highlights section, and a call-to-action leading to the Contact page.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-about-page-with-company-overview-content-and-a-simple-values-mission-section-suitable-for-a-construction-business",
+      "title": "Build the About page with company overview content and a simple values/mission section suitable for a construction business.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-services-page-with-a-grid-list-of-services-e-g-residential-commercial-renovation-consulting-using-reusable-service-card-components",
+      "title": "Build the Services page with a grid/list of services (e.g., Residential, Commercial, Renovation, Consulting) using reusable service card components.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-projects-page-with-a-responsive-portfolio-gallery-layout-showing-several-example-projects-title-short-description",
+      "title": "Build the Projects page with a responsive portfolio/gallery layout showing several example projects (title + short description).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-contact-page-with-a-contact-form-name-email-message-and-a-static-contact-information-block-phone-email-address-placeholders-the-form-may-be-non-submitting-initially-but-it-must-validate-required-fields-on-the-client",
+      "title": "Build the Contact page with a contact form (name, email, message) and a static contact information block (phone/email/address placeholders). The form may be non-submitting initially, but it must validate required fields on the client.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-theme-inspired-by-the-uploaded-construction-template-screenshots-using-an-industrial-safety-palette-e-g-charcoal-near-black-safety-yellow-off-white-with-bold-typography-and-clean-section-spacing-and-enforce-it-consistently-across-all-pages",
+      "title": "Apply a cohesive visual theme inspired by the uploaded construction template screenshots, using an industrial/safety palette (e.g., charcoal/near-black, safety yellow, off-white) with bold typography and clean section spacing, and enforce it consistently across all pages.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-required-static-image-assets-logo-and-a-hero-background-and-use-them-in-the-ui-by-placing-them-under-frontend-public-assets-generated-and-referencing-them-directly-from-the-frontend-not-via-the-backend",
+      "title": "Generate and include required static image assets (logo and a hero background) and use them in the UI by placing them under frontend/public/assets/generated and referencing them directly from the frontend (not via the backend).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a simple construction company website with pages: Home, About, Services, Projects, Contact.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "ConstructCo",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
